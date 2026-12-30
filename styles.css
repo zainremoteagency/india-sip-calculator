@@ -1,0 +1,32 @@
+:root{--navy:#001428;--navy2:#0f2942;--emerald:#006c4a;--green:#059669;--gold:#c8962e;--bg:#f8f9ff;--line:#dfe6f0;--text:#17263a;--muted:#64748b}
+*{box-sizing:border-box}body{margin:0;font-family:'Instrument Sans',system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2,h3{font-family:'Red Hat Text',system-ui,Arial,sans-serif;color:var(--navy);line-height:1.2}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);position:sticky;top:0;z-index:10}.nav{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.brand{color:#fff;font-weight:800;font-size:24px;text-decoration:none}.brand span{color:var(--gold)}
+nav a{color:#dbe7f5;text-decoration:none;margin-left:20px;font-weight:600}nav a:hover{color:#fff}
+.crumbs{color:var(--muted);font-size:14px;margin:18px 0 0}
+.hero{text-align:center;padding:34px 10px 10px}.hero h1{font-size:clamp(34px,6vw,56px);margin:0}.hero p{max-width:720px;margin:12px auto;color:var(--muted);font-size:18px}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.badges span{background:#e7f6ef;color:var(--emerald);border:1px solid #bfe6d4;padding:5px 12px;border-radius:999px;font-weight:700;font-size:14px}
+.ad{margin:28px auto;border:2px dashed #c3cede;border-radius:14px;background:#fff;text-align:center;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ad small{letter-spacing:.14em;text-transform:uppercase;font-size:11px}.ad p{margin:4px 0}
+.ad-leader{max-width:728px;min-height:90px}.ad-rect{max-width:300px;min-height:250px}
+.grid{display:grid;grid-template-columns:1fr 1.1fr;gap:22px;margin:10px 0 6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(0,20,40,.06);margin:22px 0}
+.grid .card{margin:0}
+label{display:block;font-weight:700;margin:16px 0 6px}label input{float:right;width:150px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font:inherit;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--emerald);margin:8px 0 2px}
+.presets{display:flex;gap:8px;flex-wrap:wrap}.presets button,.actions button{border:1px solid var(--line);background:#f1f6fc;border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}.presets button:hover,.actions button:hover{background:var(--emerald);color:#fff}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+.goal{font-size:18px}.goal strong{color:var(--emerald)}
+.big{font-size:clamp(34px,5vw,50px);font-weight:800;color:var(--emerald);margin:6px 0 0;font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}.stats div{background:#f6f9fd;border:1px solid var(--line);border-radius:13px;padding:14px}.stats span{display:block;color:var(--muted);font-size:14px}.stats strong{font-size:20px;font-variant-numeric:tabular-nums}.green{color:var(--green)}
+canvas{width:100%;height:auto;background:linear-gradient(#fff,#f6fbf8);border:1px solid var(--line);border-radius:13px}
+.legend{margin:10px 0;color:var(--muted)}.dot{display:inline-block;width:11px;height:11px;border-radius:50%}.navy{background:var(--navy2)}.green-bg{background:var(--green)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.note{color:var(--emerald);font-weight:700;min-height:24px}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}thead th{background:var(--navy);color:#fff}
+.prose p,.prose li{color:#334155}code{background:#eef3fa;padding:2px 7px;border-radius:6px}details{border-top:1px solid var(--line);padding:13px 0}summary{font-weight:800;cursor:pointer;color:var(--navy)}
+a{color:var(--emerald)}
+footer{background:var(--navy);color:#cbd8e8;margin-top:40px;padding:34px 0}footer strong{color:#fff;font-size:22px}footer a{color:#fff}
+@media(max-width:820px){.grid{grid-template-columns:1fr}nav a{margin-left:11px;font-size:14px}.ad-leader{min-height:50px}label input{width:125px}.card{padding:20px}}
+@media print{header,footer,.ad,.actions,.presets{display:none}body{background:#fff}}
